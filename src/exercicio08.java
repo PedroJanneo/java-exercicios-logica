@@ -1,4 +1,3 @@
-import java.util.ArrayList;
 import java.util.Scanner;
 
 public class exercicio08 {
@@ -13,30 +12,23 @@ public class exercicio08 {
         System.out.println("Valor 3: ");
         int numeroTres = scanner.nextInt();
 
-        int maior, meio, menor;
 
-        if (numeroUm > numeroDois && numeroUm > numeroTres) {
-            maior = numeroUm; // Já descobrimos o maior!
-
-            // Agora decidimos quem é o meio e o menor entre os dois que sobraram
-            if (numeroDois > numeroTres) {
-                meio = numeroDois;
-                menor = numeroTres;
-            } else {
-                meio = numeroTres;
-                menor = numeroDois;
-            }
-            if (numeroUm > numeroDois && numeroDois > numeroTres) {
-                System.out.println("A ordem é: " + numeroUm + numeroDois + numeroTres);
-            } else if (numeroTres > numeroDois && numeroDois > numeroUm) {
-                System.out.println("A ordem é: " + numeroTres + numeroDois + numeroUm);
-            } else if (numeroTres < numeroDois && numeroDois < numeroUm) {
-                System.out.println("A ordem é: " + numeroDois + numeroUm + numeroTres);
-            } else {
-                System.out.println("A ordem é: " + numeroDois + numeroUm + numeroTres);
-            }
-
-            scanner.close();
+        if (numeroUm > numeroDois && numeroDois > numeroTres) {
+            System.out.println("A ordem é: " + numeroUm + ", " + numeroDois + ", " + numeroTres);
+        } else if (numeroUm > numeroTres && numeroTres > numeroDois) {
+            System.out.println("A ordem é: " + numeroUm + ", " + numeroTres + ", " + numeroDois);
         }
+        else if (numeroDois > numeroUm && numeroUm > numeroTres) {
+            System.out.println("A ordem é: " + numeroDois + ", " + numeroUm + ", " + numeroTres);
+        } else if (numeroDois > numeroTres && numeroTres > numeroUm) {
+            System.out.println("A ordem é: " + numeroDois + ", " + numeroTres + ", " + numeroUm);
+        }
+        else if (numeroTres > numeroUm && numeroUm > numeroDois) {
+            System.out.println("A ordem é: " + numeroTres + ", " + numeroUm + ", " + numeroDois);
+        } else if (numeroTres > numeroDois && numeroDois > numeroUm) {
+            System.out.println("A ordem é: " + numeroTres + ", " + numeroDois + ", " + numeroUm);
+        }
+
+        scanner.close();
     }
 }
